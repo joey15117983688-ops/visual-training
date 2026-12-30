@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.runtime/
+/.venv
+data/
+logs/
+runs/
+*.app/
+*.pt
+*.onnx
+*.sqlite3*
+*.zip
